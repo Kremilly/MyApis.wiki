@@ -3,7 +3,7 @@ A simple Wikipedia Rest API
 ## Example of request
 
 ```shell
-https://api.kremilly.com/github?location=en&term=Microsoft&thumb_size=256&short_summary=true
+https://api.kremilly.com/wikipedia?location=en&term=Microsoft&thumb_size=256&short_summary=true
 ```
 
 ### A simple example of use in JavaScript
