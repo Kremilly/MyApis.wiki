@@ -1,3 +1,5 @@
+Generate as PDF Thumbnail for remote document
+
 ## Example of request
 
 ```shell
