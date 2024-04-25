@@ -1,5 +1,3 @@
-# ghPinnedAPI
-
 Get your pinned repositories api
 
 ## Using the api on your project
