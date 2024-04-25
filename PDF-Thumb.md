@@ -1,7 +1,3 @@
-# pdfThumb
-
-Clone this respository:
-
 ## Example of request
 
 ```shell
