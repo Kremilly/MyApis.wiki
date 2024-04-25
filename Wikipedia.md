@@ -16,6 +16,8 @@ fetch('api.kremilly.com/wikipedia?location=en&term=Microsoft&thumb_size=256&shor
    console.log(callback) 
 })
 ```
+> [!note]
+> *See [here](https://github.com/kremilly/MyApis/tree/main/examples/github) others examples in others languages and using Axios.js*
 
 #### Simple output of request:
 
@@ -31,7 +33,6 @@ fetch('api.kremilly.com/wikipedia?location=en&term=Microsoft&thumb_size=256&shor
   "title": "Microsoft"
 }
 ```
-
 ### Queries Parameters
 
 * `location` Set Wikipedia region
