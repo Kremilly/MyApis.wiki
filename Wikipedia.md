@@ -3,14 +3,14 @@ A simple Wikipedia Rest API
 ## Example of request
 
 ```shell
-https://wikipedia.kremilly.com/api?location=en&term=Microsoft&thumb_size=256&short_summary=true
+https://api.kremilly.com/github?location=en&term=Microsoft&thumb_size=256&short_summary=true
 ```
 
 ### A simple example of use in JavaScript
 
 ```javascript
 // Replace "Microsoft" for your article on Wikipedia
-fetch('https://wikipedia.kremilly.com/api?location=en&term=Microsoft&thumb_size=256&short_summary=true').then(
+fetch('api.kremilly.com/wikipedia?location=en&term=Microsoft&thumb_size=256&short_summary=true').then(
    json => json.json()
 ).then(callback => { 
    console.log(callback) 
