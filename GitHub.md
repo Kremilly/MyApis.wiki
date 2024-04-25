@@ -7,7 +7,7 @@ If you want to add your pinned repositories to your portfolio or website and can
 ### Example of request
 
 ```shell
-https://gh-pin.kremilly.com/api?user=YOUR_USERNAME
+https://api.kremilly.com/github?user=YOUR_USERNAME
 ```
 
 > [!note]
@@ -20,7 +20,7 @@ https://gh-pin.kremilly.com/api?user=YOUR_USERNAME
 
 ```javascript
 // Replace "kremilly" for your GitHub username
-fetch('https://gh-pin.kremilly.com/api?user=kremilly').then(
+fetch('https://api.kremilly.com/github?user=kremilly').then(
    json => json.json()
 ).then(callback => { 
    console.log(callback) 
