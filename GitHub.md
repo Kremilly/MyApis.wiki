@@ -37,27 +37,28 @@ fetch('https://api.kremilly.com/github?user=kremilly').then(
 
 ```json
 {
-    "commits": 99,
+    "commits": 21,
     "contributors": 1,
-    "description": "Dive deep into the web's intricate layers with Linkscraper! Whether you're a researcher, developer, or a curious explorer, our tool efficiently scans web pages to fetch links, images, emails, and much more.",
-    "forks": 2,
-    "home": "https://kremilly.github.io/Linkscraper/",
-    "issues": 1,
+    "description": "This is where you can find all the APIs I've built using the Flask framework and Python programming language. All APIs are free to use, both for personal and professional purposes, and there are no usage limits.",
+    "forks": 0,
+    "home": "https://api.kremilly.com",
+    "issues": 0,
     "languages": [
       "Python",
-      "Makefile"
+      "CSS",
+      "HTML"
     ],
-    "name": "Linkscraper",
-    "stars": 13,
+    "name": "MyApis",
+    "stars": 0,
     "tags": [
-      "cli",
-      "linkscraper",
+      "apis",
+      "flask",
       "python",
-      "scraper",
-      "security"
+      "rest-apis",
+      "web-apis"
     ],
-    "url": "https://github.com/kremilly/Linkscraper"
-  }
+    "url": "https://github.com/kremilly/MyApis"
+}
 ```
 
 ### Queries Parameters
