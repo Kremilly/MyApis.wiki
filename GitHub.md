@@ -81,6 +81,6 @@ fetch('https://api.kremilly.com/github?user=kremilly').then(
 
 ## Possible messages knowning
 
-* The user does not have any pinned repositores (Status code: 200)
-* User does not exist on GitHub (Status code: 404)
-* Error fetching pinned repositories (Status code: 500)
+* The user does not have any pinned repositores (Status code: `200`)
+* User does not exist on GitHub (Status code: `404`)
+* Error fetching pinned repositories (Status code: `500`)
