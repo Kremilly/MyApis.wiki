@@ -8,11 +8,7 @@ https://api.kremilly.com/pdfscrape?pdf=YOUR_URL
 
 ### Queries Parameters
 
-* `pdf`: Set the PDF file URL
-* `width`: Set the with of thumbnail
-* `height`: Set the height of thumbnail
-* `page`: Set the page number of file for generate thumbnail
-* `url`: Set the URL for make scrape
+* `url`: Set the your URL for make scrape
 
 ### Data returned by the API
 
