@@ -7,4 +7,5 @@ Documentation's of each API:
 * [**PDFScrape**](https://github.com/kremilly/MyApis/wiki/PDFScrape)
 * [**PDFThumb**](https://github.com/kremilly/MyApis/wiki/PDFThumb)
 * [**QRCode**](https://github.com/kremilly/MyApis/wiki/QRCode)
+* [**SciHub**](https://github.com/kremilly/MyApis/wiki/SciHub)
 * [**Wikipedia**](https://github.com/kremilly/MyApis/wiki/Wikipedia)
