@@ -9,8 +9,8 @@ https://api.kremilly.com/pdfinfo?pdf=YOUR_PDF_URL
 ### A simple example of use in JavaScript
 
 ```javascript
-// Replace "Microsoft" for your article on Wikipedia
-fetch('api.kremilly.com/wikipedia?location=en&term=Microsoft&thumb_size=256&short_summary=true').then(
+// Replace "YOUR_PDF_URL" for your pdf url
+fetch('https://api.kremilly.com/pdfinfo?pdf=YOUR_PDF_URL').then(
    json => json.json()
 ).then(callback => { 
    console.log(callback) 
