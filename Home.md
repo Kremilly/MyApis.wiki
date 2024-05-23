@@ -3,6 +3,7 @@
 Documentation's of each API:
 
 * [**CVE**](https://github.com/kremilly/MyApis/wiki/CVE)
+* [**Devto**](https://github.com/kremilly/MyApis/wiki/Devto)
 * [**GitHub**](https://github.com/kremilly/MyApis/wiki/GitHub)
 * [**PDFInfo**](https://github.com/kremilly/MyApis/wiki/PDFInfo)
 * [**PDFScrape**](https://github.com/kremilly/MyApis/wiki/PDFScrape)
