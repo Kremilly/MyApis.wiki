@@ -8,6 +8,11 @@ The CVE API provides access to information about known security vulnerabilities 
 
 This example was rendered with the username set as `kremilly`
 
+<details>
+  <summary>See <b>markdown</b> code</summary>
+  <pre><code>[![KREMILLY's articles](http://api.kremilly.com/devto?username=kremilly&color=58a6ff)](https://dev.to/kremilly)</code></pre>
+</details>
+
 [![KREMILLY's articles](http://api.kremilly.com/devto?username=kremilly&color=58a6ff)](https://dev.to/kremilly)
 
 ## Queries Parameters
