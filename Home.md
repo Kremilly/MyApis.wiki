@@ -1,4 +1,4 @@
-[**Kremilly: Api's Central**](https://api.kremilly.com)
+[**Kremilly: Api's**](https://kremilly.com/#apis)
 
 Documentation's of each API:
 
@@ -10,4 +10,5 @@ Documentation's of each API:
 * [**PDFThumb**](https://github.com/kremilly/MyApis/wiki/PDFThumb)
 * [**QRCode**](https://github.com/kremilly/MyApis/wiki/QRCode)
 * [**SciHub**](https://github.com/kremilly/MyApis/wiki/SciHub)
+* [**Statslangs**](https://github.com/kremilly/MyApis/wiki/Statslangs)
 * [**Wikipedia**](https://github.com/kremilly/MyApis/wiki/Wikipedia)
