@@ -1,5 +1,3 @@
-A simple Wikipedia Rest API
-
 ## Example of request
 
 ```shell
